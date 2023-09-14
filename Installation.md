@@ -1,16 +1,47 @@
-# BUS Installation
+# No-Frills Short URLs
+
+## Pre-requisites
+
+- A domain for your short URLs, e.g. `example.com`
+- A Cloudflare account
+
+## Installation
+
+Follow these steps to setup your own, super-fast URL shortener in minutes.
+
+### 1. Fork the Repository
+
+[Fork this repository](https://github.com/aensley/bus/fork) to your GitHub account.
+
+### 2. Setup the Cloudflare Page
+
+1. Log into the [Cloudflare Dashboard](https://dash.cloudflare.com/)
+1. Click **Workers & Pages**
+1. Click **Create Application**
+1. Click the **Pages** tab
+1. Click **Connect to Git**
+1. Select your repository and click **Begin Setup**
+1. Leave the defaults for everything, except:
+   1. **Build command**: `npm run build`
+   1. **Build output directory**: `dist`
+1. Click **Environment variables (advanced)** and add the [variables you want](#environment-variables) (`DOMAIN` at a minimum)
+1. Click **Save and Deploy**
+
+### 3. Setup the KV Store
 
 TBA
 
-### Authentication
+### 4. Setup the D1 Database
 
 TBA
 
-## Configuration
+### 5. Setup Access
+
+TBA
+
+## Environment Variables
 
 Configuration is performed through Cloudflare Pages' Environment variables.
-
-### Settings
 
 | Environment Variable | Required | Default | Description                                                                           |
 | -------------------- | -------- | ------- | ------------------------------------------------------------------------------------- |
