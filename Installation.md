@@ -1,19 +1,17 @@
-# No-Frills Short URLs
-
-## Pre-requisites
+# Pre-requisites
 
 - A domain for your short URLs, e.g. `example.com`
 - A Cloudflare account
 
-## Installation
+# Installation
 
 Follow these steps to setup your own, super-fast URL shortener in minutes.
 
-### 1. Fork the Repository
+## 1. Fork the Repository
 
 [Fork this repository](https://github.com/aensley/bus/fork) to your GitHub account.
 
-### 2. Setup the Cloudflare Page
+## 2. Setup the Cloudflare Page
 
 1. Log into the [Cloudflare Dashboard](https://dash.cloudflare.com/)
 1. Click **Workers & Pages**
@@ -27,19 +25,19 @@ Follow these steps to setup your own, super-fast URL shortener in minutes.
 1. Click **Environment variables (advanced)** and add the [variables you want](#environment-variables) (`DOMAIN` at a minimum)
 1. Click **Save and Deploy**
 
-### 3. Setup the KV Store
+## 3. Setup the KV Store
 
 TBA
 
-### 4. Setup the D1 Database
+## 4. Setup the D1 Database
 
 TBA
 
-### 5. Setup Access
+## 5. Setup Access
 
 TBA
 
-## Environment Variables
+# Environment Variables
 
 Configuration is performed through Cloudflare Pages' Environment variables.
 
